@@ -1,0 +1,22 @@
+node_modules/
+dist/
+build/
+*.log
+.DS_Store
+.env
+.env.local
+
+# Frontend
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# Backend
+backend/data/
+backend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
